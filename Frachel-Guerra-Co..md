@@ -1,2 +1,3 @@
+Founded by a newly-wed tech and outdoor loving couple who chase adventure and dream of working together no matter where life takes them.
 
-The Extraction Lab was created by a newly-wed tech and outdoor loving couple who dreamed of working together in the comfort of their own home. We dream of working together on the forefront of technology while having the flexibility to travel the world. We dream of optimizing our productivity no matter where life takes us.
+Join the adventure. 
