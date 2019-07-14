@@ -1,1 +1,3 @@
 Frachel Guerra Co. was founded by a newly-wed couple who enjoy the outdoors as much as they love being productive. With dreams of being digital nomads and working together in the comfort of our own home, we find pleasure in aiming to bring the latest products in technological advancement to your next outdoor adventure.
+
+Franco Guerra is completing his undergraduate degree in agricultural science and he currently working in the sales industry.
